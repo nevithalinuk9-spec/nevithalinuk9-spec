@@ -1,4 +1,3 @@
-## Hi there 👋
 # Hi, I'm Nevitha 👋
 
 I'm a Computer Science & Artificial Intelligence student at Technische Hochschule Ingolstadt, working toward a career in data analytics with a strong interest in AI.
@@ -26,7 +25,7 @@ Before I started my degree I spent six months as a data and analytics intern, wh
 
 Feel free to get in touch if you're working on something interesting or just want to talk data.
 
-📧 nevithalinuk9@gmail.com
+📧 nevithacontactgmail.com
 <!--
 **nevithalinuk9-spec/nevithalinuk9-spec** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
