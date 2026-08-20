@@ -1,6 +1,6 @@
 # Hi, I'm Nevitha 👋
 
-I'm a Computer Science & Artificial Intelligence student at Technische Hochschule Ingolstadt, working toward a career in data analytics with a strong interest in AI.
+I'm a Computer Science & Artificial Intelligence student at Technische Hochschule Ingolstadt, working toward a career in the field of AI.
 
 ## What I do
 
